@@ -9,7 +9,7 @@ Acceptable `IMC Messages` are:
   
 Write the data you wish to pass in an `NBTTagCompound`. 
   
-`addenderfugerecipe` requires an `ItemStack input`, `ItemStack output`. Optionally, you can include a `float xp` for experience gained. if `float xp` is omitted, it'll default to `0f`.  
+# `addenderfugerecipe` requires an `ItemStack input`, `ItemStack output`. Optionally, you can include a `float xp` for experience gained. if `float xp` is omitted, it'll default to `0f`.  
 `addenderfugefuel` requires an `ItemStack input` and `int burntime`.  
 `removeenderfugerecipe` requires an `ItemStack input` and `ItemStack output`. If the recipe you're trying to remove does not exist, Enderfuge will throw an error in the console.  
 `removeenderfugefuel` requires an `ItemStack input`.
